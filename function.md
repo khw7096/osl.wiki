@@ -1,0 +1,3 @@
+- pow
+- sin
+- cos
