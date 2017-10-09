@@ -1,6 +1,7 @@
-- pow
-- sin
-- cos
+- pow([V|f],float)
+- sin(V or float)
+- cos(V or float)
+- clamp(float value, float min, float max)
 
 #### shader
 - diffuse(N)
