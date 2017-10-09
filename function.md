@@ -2,6 +2,7 @@
 - sin(V or float)
 - cos(V or float)
 - clamp(float value, float min, float max)
+- calculatenormal(P)
 
 #### shader
 - diffuse(N)
