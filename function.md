@@ -4,6 +4,10 @@
 - clamp(float value, float min, float max)
 - calculatenormal(P)
 
+#### noise
+- noise(P)
+- cellnoise(P,2)
+
 #### shader
 - diffuse(N)
 - principled_diffuse(N, float)
