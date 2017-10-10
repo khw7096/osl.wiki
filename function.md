@@ -1,4 +1,4 @@
-- pow([V|f],float)
+- pow( [V|f], float)
 - sin(V or float)
 - cos(V or float)
 - clamp(float value, float min, float max)
